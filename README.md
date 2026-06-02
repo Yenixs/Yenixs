@@ -1,21 +1,23 @@
-## Hi there 👋
+## Hi Everyone 👋
 My name is **Tee**, and I am from **Thailand** :3  
 
-I like **coding** and listening to **J-Pop music**.  
+I like to **coding** and listening to **music**.  
 My favourite J-Pop artist is [Taira Aoi](https://www.instagram.com/taira_aoi) – she has a beautiful voice 🎶  
 
 ## Skill 🧑‍💻
-I have been coding for **3 years**, and my main skills are:  
+I have been coding for **4 years**, and my main skills are:  
 **Lua • HTML • CSS • JavaScript (learning) • TypeScript (learning)**
 
 ## Projects 🚀
-I’m currently working on **Yenix Hub**, and it is **available now** :3
-I have a whitelist service called **[Luasync](https://discord.gg/aPnpBbntRA)**
-and It very cheap lol
+I'm currently working at **Yenix Hub** and **LuaSync**, Which are all about Roblox scripting :33
 
 ## 🔐 Currently Learning
 
-I'm currently diving into **Cybersecurity** 🎓, Maybe long time - There's so much to learn in this field!
+I'm currently diving into **Cybersecurity** and **Enginner** 🎓 
+Maybe long time - There's so much to learn in this field! 💖
+
+
+I hope whoever find this will be happy forever.
 
 ---
 
