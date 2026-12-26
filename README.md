@@ -6,7 +6,7 @@ My favourite J-Pop artist is [Taira Aoi](https://www.instagram.com/taira_aoi) �
 
 ## Skill 🧑‍💻
 I have been coding for **4 years**, and my main skills are:  
-**Lua • HTML • CSS • JavaScript (learning) • TypeScript (learning)**
+**Luau • HTML • CSS • JavaScript (learning) • TypeScript (learning)**
 
 ## Projects 🚀
 I'm currently working at **Yenix Hub** and **LuaSync**, Which are all about Roblox scripting :33
